@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white p-6 shadow-sm">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <div class="font-bold text-xl">My Portfolio</div>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="hover:text-blue-600">About</a></li>
+                <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+                <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="p-10 max-w-4xl mx-auto">
+        <section id="about" class="mb-16">
+            <h1 class="text-3xl font-bold mb-6">About Me</h1>
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <img src="Images/IMG_9824.jpg" alt="Profile Picture" class="w-40 h-40 rounded-full shadow-lg">
+                <p class="text-lg">
+                    I am a Computer Science student at Texas A&M University-San Antonio. 
+                    I have a strong interest in algorithm analysis and building machine 
+                    learning models to solve real-world problems.
+                </p>
+            </div>
+        </section>
+
+        <section id="projects" class="mb-16">
+            <h2 class="text-2xl font-bold mb-6">Software Projects</h2>
+            <ul class="space-y-4">
+                <li class="bg-white p-4 rounded shadow-sm border border-gray-200">
+                    <strong>Machine Learning Flood Detection Model:</strong> Developed a predictive model to identify flood risks using environmental datasets.
+                </li>
+                <li class="bg-white p-4 rounded shadow-sm border border-gray-200">
+                    <strong>Credit Card Fraud Detection:</strong> Developed machine learning models for Big Data systems.
+                </li>
+                <li class="bg-white p-4 rounded shadow-sm border border-gray-200">
+                    <strong>Cortex SAS Viya Competition:</strong> Optimized Decision Tree, Gradient Boosting, and Forest models to improve misclassification rates.
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2 class="text-2xl font-bold mb-4">Contact</h2>
+            <p>Email: epool01@jaguar.tamu.edu</p>
+            <p>GitHub: <a href="https://github.com/CoreyPoole" target="_blank" class="text-blue-600 underline">github.com/CoreyPoole</a></p>
+        </section>
+    </main>
+
+</body>
+</html>
